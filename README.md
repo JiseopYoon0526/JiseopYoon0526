@@ -1,8 +1,8 @@
 # JiseopYoon     
-### JBSH 31th
-### SKKU SoftWare 23
+### 2021~2022 JBSH (31th)
+### 2023 ~ SKKU Computer Science & Engineering
 # Interests
-### python, C
+### Python, C, Machine Learning, Deep RL
 # My stats
  
   [![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=JiseopYoon0526)](https://github.com/anuraghazra/github-readme-stats)
